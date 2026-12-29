@@ -1,0 +1,17 @@
+{
+  "name": "escaner-riesgo-tokens",
+  "version": "1.0.0",
+  "description": "Debida diligencia on-chain de tokens de Solana: puntaje de riesgo explicado para gestión de riesgo y prevención de fraude en activos digitales.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Juan José Giraldo Aristizabal",
+  "engines": { "node": ">=20.12" },
+  "bin": { "escaner-riesgo-tokens": "scan.mjs" },
+  "scripts": {
+    "escanear": "node scan.mjs",
+    "demo": "node scan.mjs --desde ejemplos/caso-alto-riesgo.json",
+    "demo:bajo": "node scan.mjs --desde ejemplos/caso-bajo-riesgo.json",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "keywords": ["solana", "gestion-de-riesgo", "prevencion-de-fraude", "aml", "kyt", "debida-diligencia", "activos-digitales", "on-chain"]
+}

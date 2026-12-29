@@ -1,0 +1,1017 @@
+{
+ "version": 1,
+ "mint": "XmLDXFLmCriLBNx486KdWc5AUg6hqKYVREcSQVbNYWVz",
+ "origen": "demo sintética",
+ "recolectadoEn": "2026-12-15T15:00:00.000Z",
+ "ahora": 1797346800000,
+ "avisos": [
+  "Datos sintéticos generados para la demostración: las direcciones no corresponden a cuentas reales."
+ ],
+ "operaciones": [
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+   "amount": 30000000,
+   "usdVolume": 130,
+   "usdPrice": 0.000004333333333333333,
+   "holderTags": [
+    "dev_team"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-001"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+   "amount": 62000000,
+   "usdVolume": 290,
+   "usdPrice": 0.00000467741935483871,
+   "holderTags": [
+    "bundler"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-002"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c",
+   "amount": 58000000,
+   "usdVolume": 280,
+   "usdPrice": 0.000004827586206896552,
+   "holderTags": [
+    "bundler"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-003"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+   "amount": 90000000,
+   "usdVolume": 430,
+   "usdPrice": 0.000004777777777777777,
+   "holderTags": [
+    "top_holder"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-004"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "RAuZ4ftJrqQ6FVcGT23JRb1UqcYTs2CBX9nCUAEA1M1U",
+   "amount": 70000000,
+   "usdVolume": 340,
+   "usdPrice": 0.000004857142857142857,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-005"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:00.000Z",
+   "type": "buy",
+   "traderAddress": "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2",
+   "amount": 50000000,
+   "usdVolume": 250,
+   "usdPrice": 0.000005,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-006"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:03.000Z",
+   "type": "buy",
+   "traderAddress": "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid",
+   "amount": 8000000,
+   "usdVolume": 110,
+   "usdPrice": 0.00001375,
+   "holderTags": [],
+   "isMev": true,
+   "txHash": "demo-alto-op-007"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:06.000Z",
+   "type": "buy",
+   "traderAddress": "SnyFbirUvPcZbzfrF1dcnC4aAsdwSKrWqHFaEkpDmk6Y",
+   "amount": 9400000,
+   "usdVolume": 132,
+   "usdPrice": 0.000014042553191489362,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-008"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:09.000Z",
+   "type": "buy",
+   "traderAddress": "BX9qGeFYPsFvwRoUZZnSrJuGTd3hYh2ezogUu5avGLh5",
+   "amount": 10800000,
+   "usdVolume": 154,
+   "usdPrice": 0.000014259259259259259,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-009"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:14.000Z",
+   "type": "buy",
+   "traderAddress": "oNqxNbmcZ39621tCCgUExnJDa5EuCymqGyXQ5K9HDMY3",
+   "amount": 12200000,
+   "usdVolume": 176,
+   "usdPrice": 0.00001442622950819672,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-010"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:19.000Z",
+   "type": "buy",
+   "traderAddress": "DTFWMEPS2o7bv2ArP3QWYcTZp3JhGhwNgPexL3XA3bL6",
+   "amount": 13600000,
+   "usdVolume": 198,
+   "usdPrice": 0.000014558823529411765,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-011"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:25.000Z",
+   "type": "buy",
+   "traderAddress": "i1gRWg9uZo4ygRk8QCZeaB8PAyW5rJFEzhNYhu7QyBcw",
+   "amount": 15000000,
+   "usdVolume": 220,
+   "usdPrice": 0.000014666666666666666,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-012"
+  },
+  {
+   "timestamp": "2026-12-15T13:25:48.000Z",
+   "type": "sell",
+   "traderAddress": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+   "amount": 30000000,
+   "usdVolume": 520,
+   "usdPrice": 0.000017333333333333332,
+   "holderTags": [
+    "dev_team"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-013"
+  },
+  {
+   "timestamp": "2026-12-15T13:27:29.000Z",
+   "type": "buy",
+   "traderAddress": "iX3rVcvdX3L8azkaDPBazQCQWeyq6aBXvopBbLsRZ6W4",
+   "amount": 12872757.372679189,
+   "usdVolume": 196,
+   "usdPrice": 0.000015225953098128407,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-014"
+  },
+  {
+   "timestamp": "2026-12-15T13:30:07.000Z",
+   "type": "buy",
+   "traderAddress": "1EUuroag76RRzizayvhYG8pQzPbLCLSZdwozTpx61QeM",
+   "amount": 9139836.119953543,
+   "usdVolume": 604,
+   "usdPrice": 0.00006608433587571481,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-015"
+  },
+  {
+   "timestamp": "2026-12-15T13:31:00.000Z",
+   "type": "sell",
+   "traderAddress": "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+   "amount": 40000000,
+   "usdVolume": 1100,
+   "usdPrice": 0.0000275,
+   "holderTags": [
+    "bundler"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-038"
+  },
+  {
+   "timestamp": "2026-12-15T13:33:25.000Z",
+   "type": "buy",
+   "traderAddress": "cq2YNJtbejpsBUdzPgWXEWbaf8uRVan9JaU6hwL4uEiv",
+   "amount": 7174671.397311613,
+   "usdVolume": 775,
+   "usdPrice": 0.00010801888436178367,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-016"
+  },
+  {
+   "timestamp": "2026-12-15T13:34:00.000Z",
+   "type": "sell",
+   "traderAddress": "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c",
+   "amount": 58000000,
+   "usdVolume": 1500,
+   "usdPrice": 0.00002586206896551724,
+   "holderTags": [
+    "bundler"
+   ],
+   "isMev": false,
+   "txHash": "demo-alto-op-039"
+  },
+  {
+   "timestamp": "2026-12-15T13:36:02.000Z",
+   "type": "buy",
+   "traderAddress": "punDYvgNQVd94o5FcU64USMB7BR2ueSvpeFAWjW2PaSx",
+   "amount": 12184078.019112349,
+   "usdVolume": 663,
+   "usdPrice": 0.000054415278608688834,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-017"
+  },
+  {
+   "timestamp": "2026-12-15T13:39:51.000Z",
+   "type": "buy",
+   "traderAddress": "BJDEbfBcwoFDUXQQNR4FEHWDef6v7bS3WVAytHvZ1uHB",
+   "amount": 9161077.536875382,
+   "usdVolume": 283,
+   "usdPrice": 0.000030891562576657805,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-018"
+  },
+  {
+   "timestamp": "2026-12-15T13:42:40.000Z",
+   "type": "buy",
+   "traderAddress": "LeKr3KfHQ5Q4hD72GUpBXcp88BaySwDXxJ3oaYSTnt4a",
+   "amount": 8347781.532909721,
+   "usdVolume": 397,
+   "usdPrice": 0.00004755754549096601,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-019"
+  },
+  {
+   "timestamp": "2026-12-15T13:46:16.000Z",
+   "type": "buy",
+   "traderAddress": "tispBMewbJ8NBmi9RwMDHSHQcgfA6Fz1uQCGwUoc6cCP",
+   "amount": 10112015.310442075,
+   "usdVolume": 493,
+   "usdPrice": 0.00004875388187861111,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-020"
+  },
+  {
+   "timestamp": "2026-12-15T13:48:29.000Z",
+   "type": "buy",
+   "traderAddress": "5ADebqZnz6cekigsELymsSXvHDyKKv8r56KL6UMESWNF",
+   "amount": 9662300.701253116,
+   "usdVolume": 166,
+   "usdPrice": 0.000017180173245743765,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-021"
+  },
+  {
+   "timestamp": "2026-12-15T13:51:43.000Z",
+   "type": "buy",
+   "traderAddress": "Uzv2JvAcPprkh6itX59WewZJTZj5i1kfJHs5cU2WTVnL",
+   "amount": 11205813.20230849,
+   "usdVolume": 410,
+   "usdPrice": 0.00003658815229184229,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-022"
+  },
+  {
+   "timestamp": "2026-12-15T13:55:40.000Z",
+   "type": "buy",
+   "traderAddress": "NnMxwFX5RhquiiLNa5oBgi9Yg6MibDUh977ti4fHH3Lp",
+   "amount": 7014421.359170228,
+   "usdVolume": 215,
+   "usdPrice": 0.00003065113841770028,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-023"
+  },
+  {
+   "timestamp": "2026-12-15T13:56:00.000Z",
+   "type": "sell",
+   "traderAddress": "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid",
+   "amount": 8000000,
+   "usdVolume": 230,
+   "usdPrice": 0.00002875,
+   "holderTags": [],
+   "isMev": true,
+   "txHash": "demo-alto-op-040"
+  },
+  {
+   "timestamp": "2026-12-15T13:58:41.000Z",
+   "type": "buy",
+   "traderAddress": "KRNfWMMnyrMuCUGmjjeRczyqyT1uJGcuC6d4gb6HZbGg",
+   "amount": 5188657.677499577,
+   "usdVolume": 270,
+   "usdPrice": 0.0000520365799368197,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-024"
+  },
+  {
+   "timestamp": "2026-12-15T14:01:12.000Z",
+   "type": "buy",
+   "traderAddress": "7zDRHbeb3Ypinq3hjJXMi1S8yiYCiGhRXeyk5JMpSyHD",
+   "amount": 9883824.134245515,
+   "usdVolume": 266,
+   "usdPrice": 0.00002691266015937719,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-025"
+  },
+  {
+   "timestamp": "2026-12-15T14:05:00.000Z",
+   "type": "sell",
+   "traderAddress": "cq2YNJtbejpsBUdzPgWXEWbaf8uRVan9JaU6hwL4uEiv",
+   "amount": 4000000,
+   "usdVolume": 114,
+   "usdPrice": 0.0000285,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-041"
+  },
+  {
+   "timestamp": "2026-12-15T14:05:17.000Z",
+   "type": "buy",
+   "traderAddress": "BxRU4jFchKkzym1rgaYfn7e4REFBUgum8xo3wmKMS75F",
+   "amount": 6536853.237310424,
+   "usdVolume": 287,
+   "usdPrice": 0.00004390491717970489,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-026"
+  },
+  {
+   "timestamp": "2026-12-15T14:08:27.000Z",
+   "type": "buy",
+   "traderAddress": "zxgKhdkyNegw5cPMZ9ybaQxDHGbYfLX4zaYTtvPw4CpE",
+   "amount": 7780574.909877032,
+   "usdVolume": 195,
+   "usdPrice": 0.00002506241534317184,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-027"
+  },
+  {
+   "timestamp": "2026-12-15T14:11:18.000Z",
+   "type": "buy",
+   "traderAddress": "FcQSk2ffPDip9jERYqk5g9RsPKa8mLA3cFV9t8yjRjyj",
+   "amount": 6993487.382074818,
+   "usdVolume": 438,
+   "usdPrice": 0.00006262969761304621,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-028"
+  },
+  {
+   "timestamp": "2026-12-15T14:12:00.000Z",
+   "type": "sell",
+   "traderAddress": "LeKr3KfHQ5Q4hD72GUpBXcp88BaySwDXxJ3oaYSTnt4a",
+   "amount": 4000000,
+   "usdVolume": 128,
+   "usdPrice": 0.000032,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-042"
+  },
+  {
+   "timestamp": "2026-12-15T14:14:18.000Z",
+   "type": "buy",
+   "traderAddress": "pJkVjM1TUExvE5XCdF9mFVTcSNhHTempnkxWKV7uSddm",
+   "amount": 9945508.965291083,
+   "usdVolume": 573,
+   "usdPrice": 0.00005761394434409718,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-029"
+  },
+  {
+   "timestamp": "2026-12-15T14:16:41.000Z",
+   "type": "buy",
+   "traderAddress": "UtXjypV4m9eYcqVcE59wkW3WrnUcPBkJ4ovPNWHo9u2A",
+   "amount": 4284065.910847858,
+   "usdVolume": 456,
+   "usdPrice": 0.0001064409393994952,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-030"
+  },
+  {
+   "timestamp": "2026-12-15T14:19:00.000Z",
+   "type": "sell",
+   "traderAddress": "5ADebqZnz6cekigsELymsSXvHDyKKv8r56KL6UMESWNF",
+   "amount": 4000000,
+   "usdVolume": 66,
+   "usdPrice": 0.0000165,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-043"
+  },
+  {
+   "timestamp": "2026-12-15T14:20:55.000Z",
+   "type": "buy",
+   "traderAddress": "KjpkTYG2beVmKe6JrySDvFAqYUvBuQ7BARxVmtNyRq7q",
+   "amount": 11881257.815752178,
+   "usdVolume": 834,
+   "usdPrice": 0.00007019458822737458,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-031"
+  },
+  {
+   "timestamp": "2026-12-15T14:24:28.000Z",
+   "type": "buy",
+   "traderAddress": "BNWB1Afvw3mjSU9dw7zrUP5RnRjiXT3aK8r3o3EdvTLn",
+   "amount": 4043223.050190136,
+   "usdVolume": 303,
+   "usdPrice": 0.00007494021384394095,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-032"
+  },
+  {
+   "timestamp": "2026-12-15T14:26:00.000Z",
+   "type": "sell",
+   "traderAddress": "7zDRHbeb3Ypinq3hjJXMi1S8yiYCiGhRXeyk5JMpSyHD",
+   "amount": 4000000,
+   "usdVolume": 104,
+   "usdPrice": 0.000026,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-044"
+  },
+  {
+   "timestamp": "2026-12-15T14:27:04.000Z",
+   "type": "buy",
+   "traderAddress": "Eu1tdQMvFH5t3pkDRUm371t7q6jKg4YgFsutpbSeDsnx",
+   "amount": 11684988.088905811,
+   "usdVolume": 455,
+   "usdPrice": 0.00003893885013301767,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-033"
+  },
+  {
+   "timestamp": "2026-12-15T14:29:42.000Z",
+   "type": "buy",
+   "traderAddress": "57uQpW6cNzrBRudiws8A51Xtoo7rn4nXKmjJcp9tMvfY",
+   "amount": 6579337.466740981,
+   "usdVolume": 525,
+   "usdPrice": 0.00007979526854397002,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-034"
+  },
+  {
+   "timestamp": "2026-12-15T14:33:00.000Z",
+   "type": "sell",
+   "traderAddress": "pJkVjM1TUExvE5XCdF9mFVTcSNhHTempnkxWKV7uSddm",
+   "amount": 4000000,
+   "usdVolume": 83,
+   "usdPrice": 0.00002075,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-045"
+  },
+  {
+   "timestamp": "2026-12-15T14:33:55.000Z",
+   "type": "buy",
+   "traderAddress": "bECLPJvwThwPJ7mo5wXDDdqtvLNnnak15vXQe8rnMtXA",
+   "amount": 10268179.585691541,
+   "usdVolume": 597,
+   "usdPrice": 0.000058140782893192185,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-035"
+  },
+  {
+   "timestamp": "2026-12-15T14:36:25.000Z",
+   "type": "buy",
+   "traderAddress": "XUPLwfHR7vw93aZRoZAuJ1Z1MWuTxCxF8hZnuc8KLGn9",
+   "amount": 11628299.28076826,
+   "usdVolume": 849,
+   "usdPrice": 0.00007301153672610911,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-036"
+  },
+  {
+   "timestamp": "2026-12-15T14:38:00.000Z",
+   "type": "buy",
+   "traderAddress": "57uQpW6cNzrBRudiws8A51Xtoo7rn4nXKmjJcp9tMvfY",
+   "amount": 3000000,
+   "usdVolume": 90,
+   "usdPrice": 0.00003,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-046"
+  },
+  {
+   "timestamp": "2026-12-15T14:39:39.000Z",
+   "type": "buy",
+   "traderAddress": "YkpF5SU6Pe3u238jcuGwAYR1BFzpBgFt6fcvecutC9af",
+   "amount": 9186464.986763895,
+   "usdVolume": 520,
+   "usdPrice": 0.000056605016265694145,
+   "holderTags": [],
+   "isMev": false,
+   "txHash": "demo-alto-op-037"
+  }
+ ],
+ "operacionesTruncadas": false,
+ "creacion": {
+  "creador": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+  "slot": 312450000,
+  "firma": "demo-alto-creacion-047",
+  "blockTime": 1797341100000,
+  "txsEnSlot": 6
+ },
+ "arranqueOnChain": [
+  {
+   "signature": "demo-alto-creacion-047",
+   "slot": 312450000,
+   "feePayer": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+   "tokens": 30000000
+  },
+  {
+   "signature": "demo-alto-compra-048",
+   "slot": 312450000,
+   "feePayer": "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+   "tokens": 62000000
+  },
+  {
+   "signature": "demo-alto-compra-049",
+   "slot": 312450000,
+   "feePayer": "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c",
+   "tokens": 58000000
+  },
+  {
+   "signature": "demo-alto-compra-050",
+   "slot": 312450000,
+   "feePayer": "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+   "tokens": 90000000
+  },
+  {
+   "signature": "demo-alto-compra-051",
+   "slot": 312450000,
+   "feePayer": "RAuZ4ftJrqQ6FVcGT23JRb1UqcYTs2CBX9nCUAEA1M1U",
+   "tokens": 70000000
+  },
+  {
+   "signature": "demo-alto-compra-052",
+   "slot": 312450000,
+   "feePayer": "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2",
+   "tokens": 50000000
+  },
+  {
+   "signature": "demo-alto-compra-053",
+   "slot": 312450001,
+   "feePayer": "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid",
+   "tokens": 8000000
+  },
+  {
+   "signature": "demo-alto-compra-054",
+   "slot": 312450001,
+   "feePayer": "SnyFbirUvPcZbzfrF1dcnC4aAsdwSKrWqHFaEkpDmk6Y",
+   "tokens": 9400000
+  }
+ ],
+ "token": {
+  "supply": 1000000000,
+  "decimales": 6,
+  "autoridadesLeidas": true,
+  "mintAuthority": null,
+  "freezeAuthority": null,
+  "nombre": "Token Demo Alto Riesgo",
+  "simbolo": "DEMOX"
+ },
+ "tenedores": [
+  {
+   "owner": "364XrysRdLSuqrTEoJGVGpFyU7xbDVqHJMVRXxVdkRir",
+   "cantidad": 385000000,
+   "esPrograma": true
+  },
+  {
+   "owner": "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+   "cantidad": 90000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "RAuZ4ftJrqQ6FVcGT23JRb1UqcYTs2CBX9nCUAEA1M1U",
+   "cantidad": 70000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2",
+   "cantidad": 50000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+   "cantidad": 22000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "SnyFbirUvPcZbzfrF1dcnC4aAsdwSKrWqHFaEkpDmk6Y",
+   "cantidad": 9400000,
+   "esPrograma": false
+  },
+  {
+   "owner": "punDYvgNQVd94o5FcU64USMB7BR2ueSvpeFAWjW2PaSx",
+   "cantidad": 8000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "Uzv2JvAcPprkh6itX59WewZJTZj5i1kfJHs5cU2WTVnL",
+   "cantidad": 7000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "BxRU4jFchKkzym1rgaYfn7e4REFBUgum8xo3wmKMS75F",
+   "cantidad": 6000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "1EUuroag76RRzizayvhYG8pQzPbLCLSZdwozTpx61QeM",
+   "cantidad": 5000000,
+   "esPrograma": false
+  },
+  {
+   "owner": "KjpkTYG2beVmKe6JrySDvFAqYUvBuQ7BARxVmtNyRq7q",
+   "cantidad": 4500000,
+   "esPrograma": false
+  }
+ ],
+ "mercado": {
+  "disponible": true,
+  "liquidezUsd": 24150,
+  "capitalizacionUsd": 61800,
+  "volumen24hUsd": 18900,
+  "pools": 1,
+  "dexPrincipal": "pumpfun (curva de precios)",
+  "nombre": "Token Demo Alto Riesgo",
+  "simbolo": "DEMOX"
+ },
+ "nacimientos": [
+  {
+   "billetera": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+   "nacio": 1797081900000,
+   "txs": 140,
+   "extensa": false,
+   "fondeador": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+   "solRecibido": 6
+  },
+  {
+   "billetera": "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+   "nacio": 1797330900000,
+   "txs": 6,
+   "extensa": false,
+   "fondeador": "JFSS9SrU6cRgY11reKdiEoqNePgKJnMQVwL1gDKEfCCg",
+   "solRecibido": 2.1
+  },
+  {
+   "billetera": "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c",
+   "nacio": 1797332100000,
+   "txs": 5,
+   "extensa": false,
+   "fondeador": "JFSS9SrU6cRgY11reKdiEoqNePgKJnMQVwL1gDKEfCCg",
+   "solRecibido": 1.9
+  },
+  {
+   "billetera": "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+   "nacio": 1797333900000,
+   "txs": 4,
+   "extensa": false,
+   "fondeador": "JFSS9SrU6cRgY11reKdiEoqNePgKJnMQVwL1gDKEfCCg",
+   "solRecibido": 2.6
+  },
+  {
+   "billetera": "RAuZ4ftJrqQ6FVcGT23JRb1UqcYTs2CBX9nCUAEA1M1U",
+   "nacio": 1797335400000,
+   "txs": 4,
+   "extensa": false,
+   "fondeador": "JFSS9SrU6cRgY11reKdiEoqNePgKJnMQVwL1gDKEfCCg",
+   "solRecibido": 2.2
+  },
+  {
+   "billetera": "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2",
+   "nacio": 1797339000000,
+   "txs": 3,
+   "extensa": false,
+   "fondeador": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+   "solRecibido": 1.8
+  },
+  {
+   "billetera": "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid",
+   "extensa": true,
+   "txs": 1000,
+   "fondeador": null
+  },
+  {
+   "billetera": "SnyFbirUvPcZbzfrF1dcnC4aAsdwSKrWqHFaEkpDmk6Y",
+   "nacio": 1797168300000,
+   "txs": 37,
+   "extensa": false,
+   "fondeador": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+   "solRecibido": 1.2
+  },
+  {
+   "billetera": "BX9qGeFYPsFvwRoUZZnSrJuGTd3hYh2ezogUu5avGLh5",
+   "nacio": 1793798700000,
+   "txs": 412,
+   "extensa": false,
+   "fondeador": "bu8NBpsnwvZRJgLqDuCZXH7hKdKH2gGDuRKtn5tveHAL",
+   "solRecibido": 3
+  },
+  {
+   "billetera": "oNqxNbmcZ39621tCCgUExnJDa5EuCymqGyXQ5K9HDMY3",
+   "nacio": 1796563500000,
+   "txs": 88,
+   "extensa": false,
+   "fondeador": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+   "solRecibido": 0.9
+  },
+  {
+   "billetera": "punDYvgNQVd94o5FcU64USMB7BR2ueSvpeFAWjW2PaSx",
+   "nacio": 1786109100000,
+   "txs": 690,
+   "extensa": false,
+   "fondeador": "J3ADyYpxwydAJji4duV9xkL8PctSZSq7CzNV2KkJXrPz",
+   "solRecibido": 4.5
+  }
+ ],
+ "red": {
+  "historiales": {
+   "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN": [
+    {
+     "signature": "demo-alto-creacion-047",
+     "slot": 312450000
+    },
+    {
+     "signature": "demo-alto-fondeo-055",
+     "slot": 312449700
+    },
+    {
+     "signature": "demo-alto-conjunta-056",
+     "slot": 312449480
+    },
+    {
+     "signature": "demo-alto-polvo-057",
+     "slot": 312441000
+    }
+   ],
+   "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ": [
+    {
+     "signature": "demo-alto-compra-048",
+     "slot": 312450000
+    },
+    {
+     "signature": "demo-alto-conjunta-056",
+     "slot": 312449480
+    },
+    {
+     "signature": "demo-alto-cruce-058",
+     "slot": 312450900
+    },
+    {
+     "signature": "demo-alto-cruce-059",
+     "slot": 312451400
+    }
+   ],
+   "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c": [
+    {
+     "signature": "demo-alto-compra-049",
+     "slot": 312450000
+    }
+   ],
+   "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE": [
+    {
+     "signature": "demo-alto-compra-050",
+     "slot": 312450000
+    }
+   ],
+   "RAuZ4ftJrqQ6FVcGT23JRb1UqcYTs2CBX9nCUAEA1M1U": [
+    {
+     "signature": "demo-alto-compra-051",
+     "slot": 312450000
+    }
+   ],
+   "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2": [
+    {
+     "signature": "demo-alto-compra-052",
+     "slot": 312450000
+    },
+    {
+     "signature": "demo-alto-fondeo-055",
+     "slot": 312449700
+    }
+   ],
+   "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid": [],
+   "SnyFbirUvPcZbzfrF1dcnC4aAsdwSKrWqHFaEkpDmk6Y": [
+    {
+     "signature": "demo-alto-cruce-058",
+     "slot": 312450900
+    },
+    {
+     "signature": "demo-alto-cruce-059",
+     "slot": 312451400
+    }
+   ],
+   "BX9qGeFYPsFvwRoUZZnSrJuGTd3hYh2ezogUu5avGLh5": [],
+   "oNqxNbmcZ39621tCCgUExnJDa5EuCymqGyXQ5K9HDMY3": [],
+   "punDYvgNQVd94o5FcU64USMB7BR2ueSvpeFAWjW2PaSx": [
+    {
+     "signature": "demo-alto-polvo-057",
+     "slot": 312441000
+    }
+   ]
+  },
+  "txs": [
+   {
+    "signature": "demo-alto-fondeo-055",
+    "slot": 312449700,
+    "feePayer": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+    "nativeTransfers": [
+     {
+      "fromUserAccount": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+      "toUserAccount": "Spy9mFDCxsZRsquCYU4agKFAJpM88xMbvUaKxK3yWHb2",
+      "amount": 1800000000
+     }
+    ]
+   },
+   {
+    "signature": "demo-alto-conjunta-056",
+    "slot": 312449480,
+    "feePayer": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+    "nativeTransfers": []
+   },
+   {
+    "signature": "demo-alto-polvo-057",
+    "slot": 312441000,
+    "feePayer": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+    "nativeTransfers": [
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "punDYvgNQVd94o5FcU64USMB7BR2ueSvpeFAWjW2PaSx",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "Anj9TuirhYNpG7BxyM4cgQCgF8wCcbbHRJuZXjL6RVfw",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "GfNW8atSbybkt1MS99jaUMEw1FSbqPReveNd8FrqwCLg",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "a1z3gpZreeKgD9u128uJPkGGz32mqUwLNJqEUD7Z8NBr",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "avQxVeMUS1VsbFxxYwfZg8vQNHeb1NSEhwM16x4vXohH",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "iknkUdaAMoHDtKjKG3CJKMuh6BJcjpqq2w5ECNUtZiyT",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "AuBWkN2GHB2V8VQkm46K7rxEPqwTvK3A1z5RFt7zcFQp",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "H9fhyuvxP66CsWLVRCZZqqmoPj45UCY5xVT2P16SFpdL",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "eikeSxe7i3rmjc3q8Ygbyv6XdNZutnDYnb5TkKQRMWFx",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "gpkG3ZpgayyCyMcwTJ4SZ8wTW3yL6V4SaEN3mQiYMCTD",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "MbkaxJrKP9j6G1UuxaijdGcb24wRJEyyK5oMKEoBmEfp",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "y94NZesoxyh3fKmRppv658oBJCfjPuezxUwAAwW6WvMA",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "hoJggmjMUP5UdogQ4QPwx7Gyg1oTDKsVExMF3ysmzrE6",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "sGbJksNx4CGdgmEFpuzFa5X7VNmXkn6MUQhFZGoGn1AC",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "NQYGz21N7GCGw2v3Wrp2qaomhKi52sBwYUjiKbjSRTVc",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "m3qxhzmJBjC5agrW5CaJiq5KC5UpDRK1gdz4LUbrfRi7",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "hkjgcTczyh6D1a5XJmKHo4xN8xEpKjhXiohcgEaq5ccz",
+      "amount": 1000
+     },
+     {
+      "fromUserAccount": "38sFqQuKXd1RtZneYJeXxJc72FrS6prRmW2hQBzoZ54x",
+      "toUserAccount": "wisJftxEfgE8PLrm4M1cSvmLmAnwTPgi9jkaS4PZ9wPj",
+      "amount": 1000
+     }
+    ]
+   }
+  ]
+ },
+ "historialCreador": {
+  "fuentes": [
+   "caché local",
+   "API de pump.fun"
+  ],
+  "previos": [
+   {
+    "mint": "BffSutpoEchLjCderaGTfphQ3QCDEwZdFjkMbgJgKQhh",
+    "simbolo": "DEMOA",
+    "operaciones": 212,
+    "arranque": [
+     "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+     "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+     "oNqxNbmcZ39621tCCgUExnJDa5EuCymqGyXQ5K9HDMY3",
+     "6uvjhY2To1nnhyXZ7FdtdR5VtMcwZL1qrG8CwAcktpMs",
+     "jT8Ckg4UGAktPfL2bTfGuLU6PdByvvpTVUxWfYqrrwBK",
+     "Wk3QJyy39NBoXvgHGiKMz1NQqz6w6FJ3v92cAdYQ7xoA"
+    ],
+    "creadorVendio": true
+   },
+   {
+    "mint": "BCdEXjruLHBuH2iRmcFsgygLhVietLJTsBNpNK4LUqUu",
+    "simbolo": "DEMOB",
+    "operaciones": 31,
+    "arranque": [
+     "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+     "jeWVRRjLe6jxrXD1YFZzTGG92F2pyz5VFveB37i7FpSU",
+     "yysrfbup4KaS9j3uXj4WGXYbtehN1QvS3VzhpbpurNVv",
+     "A4HXEk4SpjBiuksjW5aZdZkDE5HJ5GNu7HSiCvfvrS4B"
+    ],
+    "creadorVendio": true
+   },
+   {
+    "mint": "mZNRjsiGnYqDM6R6rhxXrA7QSx6rcqLAP1eencqSvwer",
+    "simbolo": "DEMOC",
+    "operaciones": 18,
+    "arranque": [
+     "35cBPr2Tq4zRAixTqMsYWb7qgLW9BiSiiN7nTiT9xRbQ",
+     "4tdZXG4xFkxKtoj62Ln68B4jwnZAqftuXuuM5mDGDvmE",
+     "9xBmiErjszcY3Uon7jGjPYAj8Uh4B7DNqeM2zFC4auJF",
+     "HoRoWH3dp4D3RxGRYp8MJ1rz6f6rBmpNsdeYtJJqb7JJ",
+     "6Fk3XAuu24x5A32dnPPRc8Zs6xTWK4BNnamMeL4Vffei"
+    ],
+    "creadorVendio": true
+   }
+  ]
+ },
+ "saldos": {
+  "ECCjvn2m8Rd1HpFhCWP5eJHGQDP92tuvoEcssrXFcRqN": 0,
+  "A7Lqt5bvgTN33Eqqc1iLNGnnRuVeYpfRm69Cp8f4gY9c": 0,
+  "fKpjDnyaJdDapGCqBkSgpLF6CeF3f4QJAtKmdeQ8nPid": 0,
+  "BX9qGeFYPsFvwRoUZZnSrJuGTd3hYh2ezogUu5avGLh5": 0,
+  "oNqxNbmcZ39621tCCgUExnJDa5EuCymqGyXQ5K9HDMY3": 3200000
+ }
+}
